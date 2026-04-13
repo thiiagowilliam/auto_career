@@ -1,12 +1,12 @@
 import pytest
-from unittest.mock import patch
+from unittest.mock import patch, MagicMock
 from autocareer.models import Job
 from autocareer.agents import run_market_intelligence_agent
 
-@patch('autocareer.agents.genai.GenerativeModel')
-def test_run_market_intelligence_agent_success(mock_genai_model):
+@patch('autocareer.agents.genai.Client')
+def test_run_market_intelligence_agent_success(mock_genai_client):
     # Mock the response from the Gemini API
-    mock_response = """
+    mock_response_text = """
     [
         {
             "job_id": "123",
@@ -34,7 +34,12 @@ def test_run_market_intelligence_agent_success(mock_genai_model):
         }
     ]
     """
-    mock_genai_model.return_value.generate_content.return_value.text = mock_response
+    
+    mock_response = MagicMock()
+    mock_response.text = mock_response_text
+    
+    # New SDK path: client.models.generate_content
+    mock_genai_client.return_value.models.generate_content.return_value = mock_response
 
     # Call the agent
     jobs = run_market_intelligence_agent("Software Engineer", "Senior", "Remote")
