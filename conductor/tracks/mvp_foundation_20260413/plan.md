@@ -30,7 +30,7 @@ This plan outlines the phases and tasks required to build the foundational CLI a
 
 **Goal:** Build the agent responsible for searching for jobs and extracting structured data.
 
-- [ ] **Task:** Write failing tests for the Market Intelligence Agent.
+- [x] **Task:** Write failing tests for the Market Intelligence Agent. [c6df48a]
     - [ ] In a new test file `tests/test_market_intelligence.py`, write a test that calls the agent function with mock inputs.
     - [ ] The test should assert that the agent returns a list of exactly 3 valid job objects conforming to a Pydantic model.
 - [ ] **Task:** Implement the agent logic.
