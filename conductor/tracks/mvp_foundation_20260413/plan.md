@@ -15,7 +15,7 @@ This plan outlines the phases and tasks required to build the foundational CLI a
 - [x] **Task:** Create the basic source code layout. [15ddeba]
     - [ ] Create `src/autocareer/` directory.
     - [ ] Create `src/autocareer/__main__.py` to serve as the main CLI entry point.
-- [ ] **Task:** Implement the basic CLI app with Typer.
+- [x] **Task:** Implement the basic CLI app with Typer. [e6f5ed6]
     - [ ] In `__main__.py`, create a Typer application instance.
     - [ ] Add a simple "hello" command to verify the setup.
     - [ ] Add a `scan` command placeholder.
