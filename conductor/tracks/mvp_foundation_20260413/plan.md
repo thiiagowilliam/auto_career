@@ -12,7 +12,7 @@ This plan outlines the phases and tasks required to build the foundational CLI a
     - [ ] `poetry init` to create `pyproject.toml`.
     - [ ] Configure `pyproject.toml` with project name, description, and dependencies (Python, Typer, Rich, genai).
     - [ ] Run `poetry install` to create lock file and virtual environment.
-- [ ] **Task:** Create the basic source code layout.
+- [x] **Task:** Create the basic source code layout. [15ddeba]
     - [ ] Create `src/autocareer/` directory.
     - [ ] Create `src/autocareer/__main__.py` to serve as the main CLI entry point.
 - [ ] **Task:** Implement the basic CLI app with Typer.
