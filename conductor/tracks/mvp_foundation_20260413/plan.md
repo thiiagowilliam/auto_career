@@ -4,7 +4,7 @@ This plan outlines the phases and tasks required to build the foundational CLI a
 
 ---
 
-## Phase 1: Project Scaffolding & CLI Setup
+## Phase 1: Project Scaffolding & CLI Setup [checkpoint: 6230040]
 
 **Goal:** Establish the basic project structure and a working CLI entry point.
 
