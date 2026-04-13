@@ -24,9 +24,9 @@ This plan outlines the phases and tasks required to build the foundational CLI a
     - [ ] Create a `tests/` directory.
     - [ ] Write a simple test for the "hello" command.
     - [ ] Run `poetry run pytest` and ensure it passes.
-- [ ] **Task:** Conductor - User Manual Verification 'Project Scaffolding & CLI Setup' (Protocol in workflow.md)
+- [x] **Task:** Conductor - User Manual Verification 'Project Scaffolding & CLI Setup' (Protocol in workflow.md) [6230040]
 
-## Phase 2: Market Intelligence Agent Implementation
+## Phase 2: Market Intelligence Agent Implementation [checkpoint: 0233dab]
 
 **Goal:** Build the agent responsible for searching for jobs and extracting structured data.
 
@@ -46,7 +46,7 @@ This plan outlines the phases and tasks required to build the foundational CLI a
     - [x] Handle potential parsing or validation errors.
 - [x] **Task:** Ensure all tests for the agent pass. [89e2f07]
     - [x] Run `poetry run pytest` and confirm the agent's tests now pass. Mock the API call to avoid actual network requests in unit tests.
-- [ ] **Task:** Conductor - User Manual Verification 'Market Intelligence Agent Implementation' (Protocol in workflow.md)
+- [x] **Task:** Conductor - User Manual Verification 'Market Intelligence Agent Implementation' (Protocol in workflow.md) [0233dab]
 
 ## Phase 3: Integration and Final Output
 
