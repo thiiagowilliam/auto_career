@@ -52,14 +52,14 @@ This plan outlines the phases and tasks required to build the foundational CLI a
 
 **Goal:** Integrate the agent with the CLI `scan` command and present the final output to the user.
 
-- [ ] **Task:** Write failing integration test for the `scan` command.
+- [x] **Task:** Write failing integration test for the `scan` command. [7624c5d]
     - [ ] Write a test that invokes the `scan` command via a CLI runner.
     - [ ] The test should mock the agent function and assert that the command's output contains the expected job titles and company names.
-- [ ] **Task:** Integrate the agent into the `scan` command.
-    - [ ] In `__main__.py`, update the `scan` command to call `run_market_intelligence_agent`.
-    - [ ] Pass the CLI arguments (`profession`, `level`, `mode`) to the agent.
-- [ ] **Task:** Format and display the output using Rich.
-    - [ ] Use `rich.table.Table` or `rich.pretty.Pretty` to display the list of job objects in a clean, readable format in the console.
-- [ ] **Task:** Ensure the integration test passes.
-    - [ ] Run `poetry run pytest` and confirm the `scan` command's integration test now passes.
+- [x] **Task:** Integrate the agent into the `scan` command. [6c53a4d]
+    - [x] In `__main__.py`, update the `scan` command to call `run_market_intelligence_agent`.
+    - [x] Pass the CLI arguments (`profession`, `level`, `mode`) to the agent.
+- [x] **Task:** Format and display the output using Rich. [6c53a4d]
+    - [x] Use `rich.table.Table` or `rich.pretty.Pretty` to display the list of job objects in a clean, readable format in the console.
+- [x] **Task:** Ensure the integration test passes. [6c53a4d]
+    - [x] Run `poetry run pytest` and confirm the `scan` command's integration test now passes.
 - [ ] **Task:** Conductor - User Manual Verification 'Integration and Final Output' (Protocol in workflow.md)
