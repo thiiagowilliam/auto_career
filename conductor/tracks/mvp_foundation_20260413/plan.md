@@ -19,7 +19,7 @@ This plan outlines the phases and tasks required to build the foundational CLI a
     - [ ] In `__main__.py`, create a Typer application instance.
     - [ ] Add a simple "hello" command to verify the setup.
     - [ ] Add a `scan` command placeholder.
-- [ ] **Task:** Configure and run initial tests.
+- [x] **Task:** Configure and run initial tests. [5209be9]
     - [ ] Add `pytest` as a development dependency.
     - [ ] Create a `tests/` directory.
     - [ ] Write a simple test for the "hello" command.
