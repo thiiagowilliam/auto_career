@@ -12,7 +12,7 @@ Given the project's focus on data processing, AI agent orchestration, and CLI in
     - **Rich + Typer:** A modern and powerful combination for creating a user-friendly and visually appealing Command-Line Interface. `Rich` will be used for progress bars, structured tables, and styled text, while `Typer` will handle command parsing and argument validation.
 
 - **AI & Orchestration:**
-    - **Google AI Python SDK (`genai`):** The primary library for interacting with the Gemini API, enabling features like structured outputs and context caching.
+    - **Google GenAI SDK (`google-genai`):** The modern Python library for interacting with the Gemini API, enabling features like structured outputs and context caching.
     - **Conductor (self-managed):** The core of the project, orchestrating the calls between different AI agents and processing steps.
 
 - **Data Handling & RAG:**
