@@ -17,9 +17,9 @@
 - [x] **Task: Conductor - User Manual Verification 'Phase 2: Backend Core API' (Protocol in workflow.md)**
 
 ## Phase 3: Frontend Layout & Navigation
-- [~] **Task: Build Sidebar and Global Layout**
-    - [~] Implement the Sidebar component with shadcn/ui.
-    - [ ] Apply the "Cyber-Professional" theme and dark mode toggle.
+- [x] **Task: Build Sidebar and Global Layout** [checkpoint: 81abc3a]
+    - [x] Implement the Sidebar component with shadcn/ui.
+    - [x] Apply the "Cyber-Professional" theme and dark mode toggle.
 - [ ] **Task: Conductor - User Manual Verification 'Phase 3: Frontend Layout & Navigation' (Protocol in workflow.md)**
 
 ## Phase 4: Dashboard & Streaming Integration
