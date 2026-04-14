@@ -10,11 +10,11 @@
     - [x] Initialize shadcn/ui and configure the custom color palette (#0A2540, #00FF9D).
 - [x] **Task: Conductor - User Manual Verification 'Phase 1: Project Scaffolding' (Protocol in workflow.md)**
 
-## Phase 2: Backend Core API
+## Phase 2: Backend Core API [checkpoint: 1706fd4]
 - [x] **Task: Implement Streaming API Endpoint** [checkpoint: 8e781c8]
     - [x] Write tests for the `/analyze` endpoint.
     - [x] Implement the POST `/analyze` endpoint with `StreamingResponse` (mocked stages).
-- [ ] **Task: Conductor - User Manual Verification 'Phase 2: Backend Core API' (Protocol in workflow.md)**
+- [x] **Task: Conductor - User Manual Verification 'Phase 2: Backend Core API' (Protocol in workflow.md)**
 
 ## Phase 3: Frontend Layout & Navigation
 - [ ] **Task: Build Sidebar and Global Layout**
