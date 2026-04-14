@@ -1,10 +1,10 @@
 # Implementation Plan: MVP Foundation: Career OS Scaffolding and Dashboard
 
 ## Phase 1: Project Scaffolding
-- [~] **Task: Initialize Backend Foundation**
+- [x] **Task: Initialize Backend Foundation** [checkpoint: 081607c]
     - [x] Create `backend/` directory structure.
     - [x] Initialize Poetry and install FastAPI, Uvicorn, and basic dependencies.
-    - [~] Create a basic FastAPI "Hello World" app.
+    - [x] Create a basic FastAPI "Hello World" app.
 - [ ] **Task: Initialize Frontend Foundation**
     - [ ] Create `frontend/` using Next.js 15 and Tailwind CSS.
     - [ ] Initialize shadcn/ui and configure the custom color palette (#0A2540, #00FF9D).
