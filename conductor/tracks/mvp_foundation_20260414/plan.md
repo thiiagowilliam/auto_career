@@ -16,11 +16,11 @@
     - [x] Implement the POST `/analyze` endpoint with `StreamingResponse` (mocked stages).
 - [x] **Task: Conductor - User Manual Verification 'Phase 2: Backend Core API' (Protocol in workflow.md)**
 
-## Phase 3: Frontend Layout & Navigation
+## Phase 3: Frontend Layout & Navigation [checkpoint: 9429694]
 - [x] **Task: Build Sidebar and Global Layout** [checkpoint: 81abc3a]
     - [x] Implement the Sidebar component with shadcn/ui.
     - [x] Apply the "Cyber-Professional" theme and dark mode toggle.
-- [ ] **Task: Conductor - User Manual Verification 'Phase 3: Frontend Layout & Navigation' (Protocol in workflow.md)**
+- [x] **Task: Conductor - User Manual Verification 'Phase 3: Frontend Layout & Navigation' (Protocol in workflow.md)**
 
 ## Phase 4: Dashboard & Streaming Integration
 - [ ] **Task: Create Dashboard UI**
