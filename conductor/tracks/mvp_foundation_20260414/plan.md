@@ -11,8 +11,8 @@
 - [x] **Task: Conductor - User Manual Verification 'Phase 1: Project Scaffolding' (Protocol in workflow.md)**
 
 ## Phase 2: Backend Core API
-- [ ] **Task: Implement Streaming API Endpoint**
-    - [ ] Write tests for the `/analyze` endpoint.
+- [~] **Task: Implement Streaming API Endpoint**
+    - [~] Write tests for the `/analyze` endpoint.
     - [ ] Implement the POST `/analyze` endpoint with `StreamingResponse` (mocked stages).
 - [ ] **Task: Conductor - User Manual Verification 'Phase 2: Backend Core API' (Protocol in workflow.md)**
 
