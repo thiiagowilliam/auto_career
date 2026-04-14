@@ -5,9 +5,9 @@
     - [x] Create `backend/` directory structure.
     - [x] Initialize Poetry and install FastAPI, Uvicorn, and basic dependencies.
     - [x] Create a basic FastAPI "Hello World" app.
-- [ ] **Task: Initialize Frontend Foundation**
-    - [ ] Create `frontend/` using Next.js 15 and Tailwind CSS.
-    - [ ] Initialize shadcn/ui and configure the custom color palette (#0A2540, #00FF9D).
+- [~] **Task: Initialize Frontend Foundation**
+    - [x] Create `frontend/` using Next.js 15 and Tailwind CSS.
+    - [~] Initialize shadcn/ui and configure the custom color palette (#0A2540, #00FF9D).
 - [ ] **Task: Conductor - User Manual Verification 'Phase 1: Project Scaffolding' (Protocol in workflow.md)**
 
 ## Phase 2: Backend Core API
