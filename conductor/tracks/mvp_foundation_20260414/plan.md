@@ -1,0 +1,32 @@
+# Implementation Plan: MVP Foundation: Career OS Scaffolding and Dashboard
+
+## Phase 1: Project Scaffolding
+- [ ] **Task: Initialize Backend Foundation**
+    - [ ] Create `backend/` directory structure.
+    - [ ] Initialize Poetry and install FastAPI, Uvicorn, and basic dependencies.
+    - [ ] Create a basic FastAPI "Hello World" app.
+- [ ] **Task: Initialize Frontend Foundation**
+    - [ ] Create `frontend/` using Next.js 15 and Tailwind CSS.
+    - [ ] Initialize shadcn/ui and configure the custom color palette (#0A2540, #00FF9D).
+- [ ] **Task: Conductor - User Manual Verification 'Phase 1: Project Scaffolding' (Protocol in workflow.md)**
+
+## Phase 2: Backend Core API
+- [ ] **Task: Implement Streaming API Endpoint**
+    - [ ] Write tests for the `/analyze` endpoint.
+    - [ ] Implement the POST `/analyze` endpoint with `StreamingResponse` (mocked stages).
+- [ ] **Task: Conductor - User Manual Verification 'Phase 2: Backend Core API' (Protocol in workflow.md)**
+
+## Phase 3: Frontend Layout & Navigation
+- [ ] **Task: Build Sidebar and Global Layout**
+    - [ ] Implement the Sidebar component with shadcn/ui.
+    - [ ] Apply the "Cyber-Professional" theme and dark mode toggle.
+- [ ] **Task: Conductor - User Manual Verification 'Phase 3: Frontend Layout & Navigation' (Protocol in workflow.md)**
+
+## Phase 4: Dashboard & Streaming Integration
+- [ ] **Task: Create Dashboard UI**
+    - [ ] Design metrics cards and the "New Vacancy" analysis input.
+    - [ ] Implement Skeleton loading states for the dashboard.
+- [ ] **Task: Integrate SSE Streaming in UI**
+    - [ ] Implement a custom hook or utility to handle SSE from the backend.
+    - [ ] Update the UI to show real-time progress during analysis.
+- [ ] **Task: Conductor - User Manual Verification 'Phase 4: Dashboard & Streaming Integration' (Protocol in workflow.md)**

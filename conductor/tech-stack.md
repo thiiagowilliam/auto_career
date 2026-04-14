@@ -1,34 +1,21 @@
-# Technology Stack: AutoCareer.AI
+# 🛠️ Tech Stack: AutoCareer.AI (Next-Gen 2026 Edition)
 
-Given the project's focus on data processing, AI agent orchestration, and CLI interaction, a Python-based ecosystem is recommended for its robust libraries and framework support.
+## 🐍 Backend Architecture
+- **Language:** Python 3.12+ for its robust data science and AI ecosystem.
+- **Framework:** **FastAPI** to enable high-performance, asynchronous streaming via Server-Sent Events (SSE).
+- **Orchestrator:** **Conductor** for multi-agent autonomous job analysis and RAG-based optimization.
+- **Intelligence:** **Gemini SDK** utilizing **Structured Outputs** and **Context Caching** for maximum efficiency and speed.
+- **Background Jobs:** **Upstash Redis** combined with **Inngest** or **Celery** for reliable long-running tasks.
+- **PDF Engine:** **Playwright** for precise, semantically-correct PDF rendering.
 
-## 1. Programming Language
+## ⚛️ Frontend Architecture
+- **Framework:** **React 19** with **Vite** for the fastest build and development experience.
+- **Styling:** **Tailwind CSS** with **shadcn/ui** for a premium, accessible, and themeable UI.
+- **Data Fetching:** **TanStack Query (v5)** for robust state synchronization and caching.
+- **Global State:** **Zustand** or **Jotai** for minimalist and high-performance state management.
+- **Animations:** **Framer Motion** for subtle, high-quality micro-animations.
 
-- **Python 3.11+:** Chosen for its extensive support for data science, machine learning, and web scraping libraries. Its clear syntax is ideal for building and maintaining the complex logic of the agentic workflows.
-
-## 2. Core Frameworks & Libraries
-
-- **CLI Framework:**
-    - **Rich + Typer:** A modern and powerful combination for creating a user-friendly and visually appealing Command-Line Interface. `Rich` will be used for progress bars, structured tables, and styled text, while `Typer` will handle command parsing and argument validation.
-
-- **AI & Orchestration:**
-    - **Google GenAI SDK (`google-genai`):** The modern Python library for interacting with the Gemini API, enabling features like structured outputs and context caching.
-    - **Conductor (self-managed):** The core of the project, orchestrating the calls between different AI agents and processing steps.
-
-- **Data Handling & RAG:**
-    - **Pandas:** For structured data manipulation, especially for handling the JSON outputs from the scraper and analysis agents.
-    - **LangChain / LlamaIndex (or similar):** To implement the Retrieval-Augmented Generation (RAG) strategy, allowing the system to ingest the candidate's personal documents and use them as context.
-
-- **Web Scraping & Rendering:**
-    - **Beautiful Soup 4 / Scrapy:** For parsing HTML/XML from job boards if direct API access is not available.
-    - **Puppeteer (`pyppeteer`):** For the "Semantic PDF Rendering" phase. It allows for precise control over the final PDF output by rendering from a structured HTML/CSS template.
-
-## 3. Data Storage
-
-- **Local File System:** For storing configuration (`profile.yaml`), generated artifacts (`optimized_resume.md`, PDFs), and temporary strategy files (`strategy.json`). No formal database is required for the initial MVP, simplifying the architecture.
-
-## 4. Development & Tooling
-
-- **Dependency Management:** `Poetry` or `pip` with `requirements.txt` for managing project dependencies.
-- **Code Formatting & Linting:** `Black` for code formatting and `Ruff` or `Flake8` for linting to ensure code quality and consistency.
-- **Testing:** `pytest` for unit and integration testing of the agent functions and pipeline steps.
+## ☁️ Infrastructure & Database
+- **Backend-as-a-Service:** **Supabase** for Authentication (LinkedIn OAuth), PostgreSQL Database, and Storage.
+- **Serverless:** **Edge Runtime** where applicable for ultra-low latency.
+- **Telemetry:** **PostHog** (self-hosted) for product analytics and feature flagging.
