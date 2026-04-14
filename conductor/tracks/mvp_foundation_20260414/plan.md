@@ -23,8 +23,8 @@
 - [x] **Task: Conductor - User Manual Verification 'Phase 3: Frontend Layout & Navigation' (Protocol in workflow.md)**
 
 ## Phase 4: Dashboard & Streaming Integration
-- [ ] **Task: Create Dashboard UI**
-    - [ ] Design metrics cards and the "New Vacancy" analysis input.
+- [~] **Task: Create Dashboard UI**
+    - [~] Design metrics cards and the "New Vacancy" analysis input.
     - [ ] Implement Skeleton loading states for the dashboard.
 - [ ] **Task: Integrate SSE Streaming in UI**
     - [ ] Implement a custom hook or utility to handle SSE from the backend.
