@@ -5,9 +5,13 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
+import { useSSE } from "@/hooks/use-sse";
 
 export default function Home() {
   const [loading, setLoading] = useState(true);
+  const [url, setUrl] = useState("");
+  const [analyzing, setAnalyzing] = useState(false);
+  const sseData = useSSE(analyzing ? "/api/analyze" : "", { url });
 
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -16,16 +20,37 @@ export default function Home() {
     return () => clearTimeout(timer);
   }, []);
 
+  const handleAnalyze = () => {
+    setAnalyzing(true);
+  };
+
   return (
     <div>
       <h1 className="text-3xl font-bold mb-8">Dashboard</h1>
       <div className="mb-8">
         <h2 className="text-xl font-semibold mb-4">New Vacancy Analysis</h2>
         <div className="flex w-full max-w-sm items-center space-x-2">
-          <Input type="url" placeholder="Enter job URL" />
-          <Button type="submit">Analyze</Button>
+          <Input
+            type="url"
+            placeholder="Enter job URL"
+            value={url}
+            onChange={(e) => setUrl(e.target.value)}
+          />
+          <Button type="submit" onClick={handleAnalyze} disabled={analyzing}>
+            {analyzing ? "Analyzing..." : "Analyze"}
+          </Button>
         </div>
       </div>
+      {analyzing && (
+        <div className="mb-8">
+          <h2 className="text-xl font-semibold mb-4">Analysis Progress</h2>
+          <pre className="bg-muted p-4 rounded-lg">
+            {sseData.map((line, index) => (
+              <div key={index}>{line}</div>
+            ))}
+          </pre>
+        </div>
+      )}
       <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
         {loading ? (
           <>
@@ -124,3 +149,4 @@ export default function Home() {
     </div>
   );
 }
+

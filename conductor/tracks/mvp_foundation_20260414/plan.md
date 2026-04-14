@@ -26,7 +26,7 @@
 - [x] **Task: Create Dashboard UI** [checkpoint: adf1a7b]
     - [x] Design metrics cards and the "New Vacancy" analysis input.
     - [x] Implement Skeleton loading states for the dashboard.
-- [ ] **Task: Integrate SSE Streaming in UI**
-    - [ ] Implement a custom hook or utility to handle SSE from the backend.
+- [~] **Task: Integrate SSE Streaming in UI**
+    - [~] Implement a custom hook or utility to handle SSE from the backend.
     - [ ] Update the UI to show real-time progress during analysis.
 - [ ] **Task: Conductor - User Manual Verification 'Phase 4: Dashboard & Streaming Integration' (Protocol in workflow.md)**
